@@ -1,0 +1,53 @@
+{
+  "name": "subnetting",
+  "version": "1.0.0",
+  "description": "Pure TypeScript IPv4 subnetting engine with CIDR, summarization, VLSM, FLSM, and overlap detection.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run build:lib && npm run build:api",
+    "build:api": "next build",
+    "build:lib": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run build && npm run test"
+  },
+  "keywords": [
+    "ipv4",
+    "subnet",
+    "subnetting",
+    "cidr",
+    "vlsm",
+    "flsm",
+    "route-summarization",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "@types/react": "19.2.17",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.8"
+  },
+  "dependencies": {
+    "next": "^16.2.7",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "zod": "^4.4.3"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  }
+}
